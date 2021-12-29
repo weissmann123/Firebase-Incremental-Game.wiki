@@ -10,46 +10,49 @@
 Template Version history 
 Content version history  
 Table of Content  
-1 Introduction  
-2 Technical Overview4  
+1. [Introduction](https://github.com/weissmann123/Firebase-Incremental-Game/wiki/Home/_edit#1-introduction)  
+2. [Technical Overview](https://github.com/weissmann123/Firebase-Incremental-Game/wiki/Home/_edit#2-technical-overview)  
 2.1 Target System Requirements4  
 2.2 Tools Used4  
 2.3 Engines & Middleware5  
 2.4 File Format5  
 2.5 Technical Code5  
-3 Technical Feature5  
+3. Technical Feature5  
 3.1 Feature A5  
 3.2 Feature B6  
-4 Technical Design   
+4. Technical Design   
 4.1 System Architecture  
 4.2 Class Diagram    
 4.3 Database Diagram  
-5 Administrative Data  
+5. Administrative Data  
 5.1 Server  
 5.2 Database  
 5.3 Other  
-6 Reusable Codes  
-6.1 FB Module8    
-6.2 Blablabla Module  
-7 Other Notes9  
 
-￼
  
-# 1. Introduction
+# 1. Introduction  
+Incremental Game ini adalah game clicker, player harus mengklik button koin sebanyak mungkin untuk mendapatkan resource yang dapat digunakan untuk upgrade atau level up job dari player dan meningkatkan jumlah gold per klik setiap job level up.
 
 
-1.1	Purpose & Objective
+**1.1 Purpose & Objective**  
+Incremental Game ini bertujuan untuk menghibur pemain yang suka main casual game dalam waktu luangnya. Target dari game ini adalah mendapatkan gold sebanyak mungkin dan level up job untuk dapat meningkatkan jumlah gold yang dihasilkan per klik dan mendapatkan achievement saat suatu kondisi tertentu telah terpenuhi.
+
+**1.2	Project Scope**  
+Fitur aplikasi incremental game:  
+- Klik icon koin di tengah layar untuk mendapatkan gold  
+- Level up job di tab scroll view kanan layar  
+- Setiap job level up, jumlah gold per klik bertambah  
+- Ada achievement jika kondisi tertentu sudah terpenuhi  
+- Data player dapat disimpan di local atau cloud (firebase)
 
 
 
-1.2	Project Scope
+# 2. Technical Overview  
 
-
-
-2	Technical Overview
 2.1	Target System Requirements
 Platform/OS: 
-RAM:
+RAM:  
+
 2.2	Tools Used
 Users	Tool	Use
 		
@@ -123,20 +126,5 @@ Google store account
 Apple developer id		
 Username		
 Password		
-
-6	Reusable Codes
-Dokumentasikan seluruh reusable code dalam project bila ada.
-
-6.1	Modul A
-6.1.1	Description
-Modul ini digunakan untuk mengimplementasikan dsb
-Modul ini terdiri dari class bernama 
-
-6.1.2	How to Use
-
-
-7	Other Notes
-Notes lain yang perlu dicatat dalam project yang ada.
- 
 
 
