@@ -59,11 +59,15 @@ Program // Java SDK // jdk_v1.8.0 and jre_v1.8.0
 
 		
 **2.3	Engines & Middleware**  
+Game ini menggunakan unity2D karena tipe unity2D lebih cocok dan mendukung dalam pembuatan fitur incremental game ini.Game ini juga menggunakan firebase untuk menyimpan data di cloud.
 
 
-
-**2.4	File Format**  
-File type	Extension	Description
+**2.4	File Format**
+Format:  
+    
+    File typeExtensionDescription
+    Save .json Menyimpan Data seperti Gold
+    Code .cs Game Script
 		
 		
 
