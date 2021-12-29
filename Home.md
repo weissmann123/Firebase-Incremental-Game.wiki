@@ -48,25 +48,27 @@ Fitur aplikasi incremental game:
 
 
 # 2. Technical Overview  
+**2.1 Target System Requirements**  
+Platform/OS: Android 4.1 API level 16  
+RAM: 512 MB
 
-2.1	Target System Requirements
-Platform/OS: 
-RAM:  
+**2.2	Tools Used**  
+>Users // Tool // Use  
+Program // Unity // 2018.3.3.f1  
+Program // Java SDK // jdk_v1.8.0 and jre_v1.8.0
 
-2.2	Tools Used
-Users	Tool	Use
 		
-		
-2.3	Engines & Middleware
+**2.3	Engines & Middleware**  
 
 
-2.4	File Format
+
+**2.4	File Format**  
 File type	Extension	Description
 		
 		
 
-2.5	Technical Code
-2.5.1	Technical specification
+**2.5	Technical Code**  
+**2.5.1	Technical specification**  
 Type	Description
 	
 	
