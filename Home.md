@@ -6,35 +6,36 @@
     Time        Ver     Author   Changes/improvement  
     27-12-2021  1.0     Michael  Fitur save dan load
 						
-Table of Content
-Template Version history1
-Content version history2
-Table of Content3
-1 Introduction4
-2 Technical Overview4
- 2.1 Target System Requirements4
- 2.2 Tools Used4
- 2.3 Engines & Middleware5
- 2.4 File Format5
- 2.5 Technical Code5
-3Technical Feature5
-3.1Feature A5
-3.2Feature B6
-4Technical Design6
-4.1System Architecture6
-4.2Class Diagram7
-4.3Database Diagram8
-5Administrative Data8
-5.1Server8
-5.2Database8
-5.3Other8
-6Reusable Codes8
-6.1FB Module8
-6.2Blablabla Module9
-7Other Notes9
+## Table of Content  
+Template Version history 
+Content version history  
+Table of Content  
+1 Introduction  
+2 Technical Overview4  
+2.1 Target System Requirements4  
+2.2 Tools Used4  
+2.3 Engines & Middleware5  
+2.4 File Format5  
+2.5 Technical Code5  
+3 Technical Feature5  
+3.1 Feature A5  
+3.2 Feature B6  
+4 Technical Design   
+4.1 System Architecture  
+4.2 Class Diagram    
+4.3 Database Diagram  
+5 Administrative Data  
+5.1 Server  
+5.2 Database  
+5.3 Other  
+6 Reusable Codes  
+6.1 FB Module8    
+6.2 Blablabla Module  
+7 Other Notes9  
+
 ￼
  
-1	Introduction
+# 1. Introduction
 
 
 1.1	Purpose & Objective
