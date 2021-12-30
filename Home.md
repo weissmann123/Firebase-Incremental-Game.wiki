@@ -121,7 +121,8 @@ Membuat scene baru khusus untuk save file, membuat UI Canvas sebagai wadah untuk
 
 # 4	Technical Design  
 
-4.1	Class Diagram
+4.1	[Class Diagram](https://github.com/weissmann123/Firebase-Incremental-Game/blob/main/Diagram%201%20DILo.PNG)  
+
 
 
 4.2	Activity Diagram
