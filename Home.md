@@ -125,7 +125,7 @@ Membuat scene baru khusus untuk save file, membuat UI Canvas sebagai wadah untuk
 
 
 
-4.2	Activity Diagram
+4.2	[Activity Diagram](https://github.com/weissmann123/Firebase-Incremental-Game/blob/main/DILo%20Diagram%202.PNG)
 
 
 
