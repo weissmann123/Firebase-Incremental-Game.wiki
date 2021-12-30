@@ -12,15 +12,15 @@ Content version history
 Table of Content  
 1. [Introduction](https://github.com/weissmann123/Firebase-Incremental-Game/wiki/Home/_edit#1-introduction)  
 2. [Technical Overview](https://github.com/weissmann123/Firebase-Incremental-Game/wiki/Home/_edit#2-technical-overview)  
-2.1 Target System Requirements4  
-2.2 Tools Used4  
-2.3 Engines & Middleware5  
-2.4 File Format5  
-2.5 Technical Code5  
-3. Technical Feature5  
+2.1 Target System Requirements  
+2.2 Tools Used   
+2.3 Engines & Middleware   
+2.4 File Format    
+2.5 Technical Code  
+3. [Technical Feature](https://github.com/weissmann123/Firebase-Incremental-Game/wiki/Home/_edit#3technical-feature)   
 3.1 Feature A5  
 3.2 Feature B6  
-4. Technical Design   
+4. [Technical Design](https://github.com/weissmann123/Firebase-Incremental-Game/wiki/Home/_edit#4technical-design)   
 4.1 System Architecture  
 4.2 Class Diagram    
 4.3 Database Diagram  
@@ -52,11 +52,13 @@ Fitur aplikasi incremental game:
 Platform/OS: Android 4.1 API level 16  
 RAM: 512 MB
 
-**2.2	Tools Used**  
->Users // Tool // Use  
-Program // Unity // 2018.3.3.f1  
-Program // Java SDK // jdk_v1.8.0 and jre_v1.8.0
+**2.2	Tools Used**     
+ 
+    Users    Tool      Use    
+    Program  Unity     2018.3.3.f1   
+    Program  Java SDK  jdk_v1.8.0 and jre_v1.8.0 
 
+  
 		
 **2.3	Engines & Middleware**  
 Game ini menggunakan unity2D karena tipe unity2D lebih cocok dan mendukung dalam pembuatan fitur incremental game ini.Game ini juga menggunakan firebase untuk menyimpan data di cloud.
@@ -65,43 +67,60 @@ Game ini menggunakan unity2D karena tipe unity2D lebih cocok dan mendukung dalam
 **2.4	File Format**
 Format:  
     
-    File typeExtensionDescription
-    Save .json Menyimpan Data seperti Gold
-    Code .cs Game Script
+    File  typeExtension  Description
+    Save  .json          Menyimpan Data seperti Gold
+    Code  .cs            Game Script
 		
 		
 
-**2.5	Technical Code**  
-**2.5.1	Technical specification**  
-Type	Description
+**2.5	Technical Code**    
+
+**2.5.1 Technical specification**  
+Type and description 
+Platform : Android  
+Language : C#
 	
 	
 
  
 
-3	Technical Feature
-3.1	Fitur A
-Penjelasan fitur dan problem yang dihadapi, dan solusinya
+# 3	Technical Feature  
 
-3.1.1	Solution 1  
+**3.1	Fitur A**  
 
-3.1.2	Solution 2
-3.1.3	Selected Implementation
+Klik button koin / level up untuk mendapatkan gold lebih banyak per kliknya.
 
-Solusi yang dipilih dan alasannya
+**3.1.1	Solution 1**  
 
-3.2	Fitur B
-Penjelasan fitur dan problem yang dihadapi, dan solusinya
+Menggunakan fitur UI/Canvas agar dapat membuat tombol button dan fitur lain. 
 
-3.2.1	Solution 1  
+**3.1.2	Solution 2**    
 
-3.2.2	Solution 2
-3.2.3	Selected Implementation
+Membuat script untuk tombol - tombol sesuai fitur yang ingin dibuat agar ada eventnya jika di klik.  
 
-Solusi yang dipilih dan alasannya
+**3.1.3	Selected Implementation**   
+   
+Membuat UI Canvas sebagai wadah untuk button - button seperti koin dan level up job, setelah itu membuat script untuk masing - masing button. Koin besar dipasang di tengah layar, sedangkan button level up job dipasang dalam scroll view yang ada di kanan layar.
+
+**3.2	Fitur B**  
+
+Membuat fitur save local dan cloud agar progress game dapat disimpan.
+
+**3.2.1	Solution 1**  
+  
+Membuat scene baru dengan UI Canvas dan menambahkan button untuk save ke cloud dan save ke local file
+
+**3.2.2	Solution 2**  
+  
+Membuat script agar tombol save ke local dan cloud bisa berfungsi. Untuk save ke cloud menggunakan firebase.  
+
+**3.2.3	Selected Implementation**  
+  
+Membuat scene baru khusus untuk save file, membuat UI Canvas sebagai wadah untuk 2 button local dan cloud. Setelah itu membuat script untuk metode save data. Juga import library Firebase agar unity bisa mengakses firebase. 
 
 
-4	Technical Design
+# 4	Technical Design  
+
 4.1	Class Diagram
 
 
