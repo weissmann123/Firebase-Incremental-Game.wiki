@@ -131,26 +131,6 @@ Membuat scene baru khusus untuk save file, membuat UI Canvas sebagai wadah untuk
 
 
 
-5	Administrative Data
-5.1	Server
-Item	Value	Note
-Host IP		
-Domain name		
-Username		
-Password		
-5.2	Database
-Item	Value	Note
-Host IP		
-Domain name		
-Server username		
-Sserver password		
-DB username		
-DB password		
-5.3	Other
-Item	Value	Note
-Google store account		
-Apple developer id		
-Username		
-Password		
+# 5	Administrative Data
 
 
